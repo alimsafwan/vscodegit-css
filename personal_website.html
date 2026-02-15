@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en" id="top">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Alim's personal portfolio site built with HTML and CSS." />
+  <title>Alim | Portfolio</title>
+  <link href="styles.css" rel="stylesheet" />
+</head>
+
+<body>
+  <!-- Quick links -->
+  <a class="skip-link" href="#main">Skip to content</a>
+  <a href="#top" class="back-to-top" aria-label="Back to top">↑</a>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="sticky-banner">
+      <span class="sticky-banner-text">Welcome to my beginner portfolio. I am learning by building.</span>
+    </div>
+    <nav class="nav" aria-label="Primary">
+      <a class="brand" href="#top">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span class="brand-text">Alim</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#learning">Learning</a></li>
+        <li><a href="#next-steps">Next Steps</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <a class="btn btn-small" href="#contact">Get in touch</a>
+    </nav>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="hero-content">
+        <p class="pill">Technical Support Engineer → Software Engineer</p>
+        <h1 class="hero-title">I am a beginner learning web development.</h1>
+        <p class="hero-subtitle">
+          This website is my practice project for Python, HTML, CSS, and JavaScript.
+        </p>
+
+        <div class="hero-actions">
+          <a class="btn" href="#projects">View projects</a>
+          <a class="btn btn-ghost" href="#about">Learn more</a>
+        </div>
+      </div>
+
+      <div class="hero-card" aria-label="Profile card">
+        <div class="avatar" aria-hidden="true">A</div>
+        <span class="badge">ONLINE</span>
+
+        <div class="hero-meta">
+          <p class="meta-name">Alim</p>
+          <p class="meta-role">Tech Support Engineer</p>
+          <p class="meta-tagline">I try to build one small project every week.</p>
+        </div>
+      </div>
+    </section>
+  </header>
+  <!-- List of IDs and classes used in this HTML file for reference:
+       IDs:
+       - top
+       - main
+       - about
+       - projects
+       - learning
+       - next-steps
+       - contact
+
+       Classes:
+       - site-header
+       - nav
+       - nav-links
+       - brand
+       - hero
+       - hero-content
+       - hero-title
+       - hero-subtitle
+       - section
+       - section-alt
+       - section-title
+       - section-subtitle
+       - card
+       - btn
+       - btn-small
+       - btn-ghost
+       - link
+       - link-disabled
+       - about
+       - about-text
+       - about-facts
+       - chips
+       - chip
+       - projects
+       - project-title
+       - project-desc
+       - project-tags
+       - box-demo-grid
+       - box-model-visual
+       - size-box
+       - type-grid
+       - type-card
+       - background-demo
+       - contact
+       - contact-links
+       - form
+       - form-label
+       - form-input -->
+  <!-- Main -->
+  <main id="main">
+    <!-- About -->
+    <section class="section" id="about">
+      <div class="container">
+        <h2 class="section-title">About</h2>
+
+        <div class="about">
+          <div class="about-text">
+            <p>
+              I am Alim. I currently work in technical support.
+              I am learning step by step to move into software engineering.
+            </p>
+
+            <p class="decorated-text">
+              Personal Details
+            </p>
+
+            <ul class="about-facts">
+              <li><strong>Location:</strong> Pulau Pinang</li>
+              <li><strong>Focus:</strong> Frontend and problem solving</li>
+              <li><strong>Learning:</strong> One project per week</li>
+            </ul>
+            <div class="display-demo">
+              <h3>What I Learned: Display Property</h3>
+              <p class="muted">Simple note: block takes a full line, inline stays in text, and inline-block lets me set width and height.</p>
+
+              <div class="block-box">Block element (new line)</div>
+
+              <span class="inline-box">Inline text</span>
+              <span class="inline-box">Inline text</span>
+
+              <span class="inline-block-box">Inline-block card</span>
+              <span class="inline-block-box">Inline-block card</span>
+            </div>
+          </div>
+          <div class="about-panel card">
+            <h3 class="card-title">Skills</h3>
+            <div class="chips">
+              <span class="chip">HTML</span>
+              <span class="chip">CSS</span>
+              <span class="chip">JavaScript</span>
+              <span class="chip">Git</span>
+            </div>
+
+            <div class="callout">
+              <p><strong>Currently learning:</strong> now learning CSS and moving to JavaScript.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Projects -->
+    <section class="section section-alt" id="projects">
+      <div class="container">
+        <h2 class="section-title">Projects</h2>
+        <p class="section-subtitle">
+          These are beginner projects I made while learning.
+        </p>
+
+        <div class="projects">
+          <article class="project card">
+            <h3 class="project-title">Python Beginner Projects</h3>
+            <p class="project-desc">Rock, Paper, Scissors and a small GIF project.</p>
+            <ul class="project-tags">
+              <li>Rock</li><li>Paper</li><li>Scissors</li>
+            </ul>
+            <div class="project-links">
+              <span class="link link-disabled">Source link coming soon</span>
+              <span class="link link-disabled">Live demo coming soon</span>
+            </div>
+          </article>
+          <article class="project card">
+            <h3 class="project-title">HTML Project</h3>
+            <p class="project-desc">Restaurant menu webpage.</p>
+            <ul class="project-tags">
+              <li>Food</li><li>Drinks</li><li>Orders</li>
+            </ul>
+            <div class="project-links">
+              <span class="link link-disabled">Source link coming soon</span>
+              <span class="link link-disabled">Live demo coming soon</span>
+            </div>
+          </article>
+          <article class="project card">
+            <h3 class="project-title">CSS Project</h3>
+            <p class="project-desc">This personal website.</p>
+            <ul class="project-tags">
+              <li>HTML</li><li>CSS</li><li>JavaScript</li>
+            </ul>
+            <div class="project-links">
+              <span class="link link-disabled">Source link coming soon</span>
+              <span class="link link-disabled">Live demo coming soon</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+    <!-- Learning Notes -->
+    <section class="section" id="learning">
+      <div class="container">
+        <h2 class="section-title">Beginner Notes</h2>
+        <p class="section-subtitle">These are my notes from what I learned so far in Python, HTML, and CSS.</p>
+
+        <div class="box-demo-grid">
+          <div class="box-demo card">
+            <h3>Python Notes</h3>
+            <div class="box-model-visual">
+              <div class="box-model-visual-content">
+                Python
+              </div>
+            </div>
+            <p class="muted">
+              Variables store data. If/else makes decisions. Loops repeat tasks. Functions help me reuse code.
+            </p>
+          </div>
+
+          <div class="box-demo card">
+            <h3>HTML Notes</h3>
+            <div class="sizing-row">
+              <div class="size-box size-box-content-box">HTML</div>
+            </div>
+            <p class="muted">HTML gives structure to the page: headings, paragraphs, lists, links, images, and forms.</p>
+          </div>
+
+          <div class="box-demo card">
+            <h3>CSS Notes</h3>
+            <div class="sizing-row">
+              <div class="size-box size-box-border-box">CSS</div>
+            </div>
+            <p class="muted">CSS styles the page with colors, spacing, layout, and display. Border-box makes sizing easier.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Next Steps -->
+    <section class="section section-alt" id="next-steps">
+      <div class="container">
+        <h2 class="section-title">Next Learning Steps</h2>
+        <p class="section-subtitle">
+          My next main topic is JavaScript, then I will learn more tools for web software development.
+        </p>
+
+        <div class="type-grid">
+          <div class="type-card card">
+            <h3>JavaScript Basics</h3>
+            <p>Variables, functions, arrays, objects, and loops.</p>
+          </div>
+
+          <div class="type-card card">
+            <h3>DOM and Events</h3>
+            <p>How to change HTML with JavaScript and handle clicks and form input.</p>
+          </div>
+
+          <div class="type-card card">
+            <h3>APIs and Async</h3>
+            <p>Using fetch, JSON, and async/await to get data from APIs.</p>
+          </div>
+
+          <div class="type-card card">
+            <h3>Git and GitHub</h3>
+            <p>Basic branching, pull requests, and better commit messages.</p>
+          </div>
+
+          <div class="type-card card">
+            <h3>Build and Deploy</h3>
+            <p>Project structure, debugging, and deploying my website online.</p>
+          </div>
+        </div>
+
+        <div class="background-demo card">
+          <h3>After I Learn JavaScript</h3>
+          <p>
+            Next, I plan to learn React basics, testing fundamentals, and backend basics
+            (Node.js + databases).
+          </p>
+        </div>
+      </div>
+    </section>
+    <!-- Contact -->
+    <section class="section" id="contact">
+      <div class="container">
+        <h2 class="section-title">Contact</h2>
+
+        <div class="contact">
+          <div class="contact-text">
+            <p>If you want to connect, you can use the form below.</p>
+            <ul class="contact-links">
+              <li><span class="link link-disabled">GitHub profile link (to add)</span></li>
+              <li><span class="link link-disabled">LinkedIn profile link (to add)</span></li>
+              <li><span class="link link-disabled">Email address (to add)</span></li>
+            </ul>
+          </div>
+          <form class="form card" action="#" method="post">
+            <label class="form-label">
+              Name
+              <input class="form-input" type="text" name="name" placeholder="Your name" required />
+            </label>
+            <label class="form-label">
+              Email
+              <input class="form-input" type="email" name="email" placeholder="you@email.com" required />
+            </label>
+            <label class="form-label">
+              Message
+              <textarea class="form-input form-input-textarea" name="message" rows="5" placeholder="How can I help?" required></textarea>
+            </label>
+            <button class="btn" type="submit">Send message</button>
+            <p class="form-hint">This is a demo form for now. I will connect it to a backend later.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer">
+      <p>© 2026 Alim. Built with HTML & CSS.</p>
+      <a class="link" href="#top">Back to top ↑</a>
+    </div>
+  </footer>
+</body>
+</html>
